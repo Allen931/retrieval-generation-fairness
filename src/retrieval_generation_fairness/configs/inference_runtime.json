@@ -1,0 +1,9 @@
+{
+  "server": {
+    "vllm": "0.19.1",
+    "max_model_len": 32768,
+    "gpu_memory_utilization": 0.95,
+    "dtype": "auto",
+    "seed": 0
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "bundle": {
+    "columns": [
+      "source_id",
+      "dataset",
+      "topic_type",
+      "attribute",
+      "metric",
+      "model",
+      "run",
+      "qid",
+      "cohort",
+      "construction",
+      "citation_policy",
+      "retrieval",
+      "generation"
+    ],
+    "compression": "gzip",
+    "path": "fairness_scores.csv.gz"
+  },
+  "checks": {
+    "citation_policy_rows": {
+      "exclude_wrong_citation": 105700,
+      "include_wrong_citation": 105700
+    },
+    "cohort_rows": {
+      "oracle": 12768,
+      "participant": 185864,
+      "worst": 12768
+    },
+    "models": 14,
+    "native_rows": 211400,
+    "negative_score_rows": 0,
+    "participant_native_rows": 185864,
+    "score_max": 0.9437,
+    "score_min": 0.0,
+    "source_rows": {
+      "movie": 47376,
+      "researcher_controlled": 7392,
+      "researcher_fw1_participant": 15960,
+      "researcher_fw2_participant": 23184,
+      "trec_controlled": 10752,
+      "trec_participant": 106736
+    }
+  },
+  "controlled_reference": {
+    "path": "controlled_points_reference.csv"
+  },
+  "parameters": {
+    "citation_policies": [
+      "include_wrong_citation",
+      "exclude_wrong_citation"
+    ],
+    "composites_stored": false,
+    "cutoff": 10,
+    "difference_direction": "retrieval_minus_generation",
+    "output_population": "all generated outputs"
+  },
+  "schema_version": 3,
+  "utility_bundle": {
+    "checks": {
+      "citation_policy_rows": {
+        "exclude_wrong_citation": 105700,
+        "include_wrong_citation": 105700
+      },
+      "metric_rows": {
+        "ERR@10": 105700,
+        "iRBU@10": 105700
+      },
+      "rows": 211400,
+      "topic_run_policy_rows": 105700
+    },
+    "columns": [
+      "source_id",
+      "dataset",
+      "topic_type",
+      "metric",
+      "model",
+      "run",
+      "qid",
+      "cohort",
+      "construction",
+      "citation_policy",
+      "retrieval",
+      "generation"
+    ],
+    "compression": "gzip",
+    "path": "utility_scores.csv.gz"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "fairness": {
+    "exclude_wrong_citation": "exclude_wrong_citation/fairness/render_manifest.json",
+    "include_wrong_citation": "include_wrong_citation/fairness/render_manifest.json"
+  },
+  "schema_version": 1,
+  "utility": {
+    "exclude_wrong_citation": "exclude_wrong_citation/utility/render_manifest.json",
+    "include_wrong_citation": "include_wrong_citation/utility/render_manifest.json"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "dataset": {},
+  "generation_template_set": "fairweb_researcher_list",
+  "passage_top_k": 10,
+  "retrieval_artifact_builder": {
+    "name": "fairweb_researcher_runfile",
+    "params": {}
+  },
+  "generator": {
+    "name": "saved_answers_only",
+    "params": {}
+  },
+  "writer": {
+    "name": "jsonl",
+    "params": {}
+  },
+  "reporters": [
+    {
+      "name": "fairweb_researcher",
+      "params": {
+        "ntcir_dir": "../../inputs/tools/NTCIREVAL",
+        "cutoff": 10
+      }
+    }
+  ]
+}

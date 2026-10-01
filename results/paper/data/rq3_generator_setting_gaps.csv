@@ -1,0 +1,253 @@
+condition_id,condition_order,dataset,topic_type,attribute_id,attribute,metric,model,model_order,family,model_label,gap
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.284914
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.19766433333333333
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.14738433333333334
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.15280533333333338
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.094055333333333352
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.11536800000000003
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.11213100000000001
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.087372666666666654
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.16060966666666671
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.12149033333333334
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.11159766666666671
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.11582533333333336
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.096822333333333371
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.088812666666666679
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.27534266666666662
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.20632933333333331
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.16035533333333332
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.16604766666666665
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.10014099999999998
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.12605766666666665
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.12417266666666665
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.099094666666666692
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.16973633333333332
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.14065699999999998
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.12087500000000001
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.12104333333333331
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.11378466666666667
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.10512133333333334
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.28012833333333331
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.20199683333333332
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.15386983333333332
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.15942649999999997
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.097098166666666624
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.12071283333333332
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.11815183333333332
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.093233666666666659
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.16517299999999999
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.13107366666666662
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.11623633333333333
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.11843433333333331
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.10530349999999999
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.09696699999999997
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.2693214975845411
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.13281038647342999
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.12417826086956524
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.12354879227053142
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.064919806763285071
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.068557004830917923
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.082741787439613551
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.070956763285024205
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.15028599033816425
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.097450966183574905
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.084562801932367204
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.080220531400966216
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.061462560386473492
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,RATINGS,GF-RNOD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.067295169082125628
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.26399009661835748
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.13346666666666671
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.12791642512077298
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.1247277777777778
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.060301932367149758
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.070995652173913071
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.087242753623188452
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.074893961352657024
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.15593333333333337
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.10305410628019324
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.089492753623188454
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.080230676328502448
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.063561594202898558
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,ORIGIN,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.073349033816425158
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.26665579710144921
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.13313852657004827
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.12604734299516906
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.12413828502415458
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.062610869565217331
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.069776328502415441
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.084992270531400932
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.072925362318840559
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.15310966183574876
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.10025253623188404
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.087027777777777759
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.080225603864734263
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.062512077294685969
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Composition,Equal-weight combined GF@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.070322101449275309
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.29882210526315783
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.15744421052631574
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.17152842105263155
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.21846245614035081
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.1809954385964912
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.079790526315789423
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.16816491228070168
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.086550175438596388
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.15998175438596487
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.15129052631578946
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.10456736842105258
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.14972280701754381
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.064762807017543833
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.091041052631578939
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.33241543859649125
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.17528736842105266
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.18737087719298251
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.2400673684210527
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.19490280701754392
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.077828771929824625
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.18110807017543867
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.088718947368421147
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.17768140350877198
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.16709228070175444
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.11357543859649127
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.16616070175438602
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.069558245614035175
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.096479298245614131
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.31561877192982457
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.16636578947368424
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.17944964912280703
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.22926491228070178
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.18794912280701756
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.078809649122807024
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.17463649122807018
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.087634561403508809
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.16883157894736844
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.15919140350877198
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.10907140350877198
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.15794175438596492
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.067160526315789504
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.093760175438596521
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.19088285024154586
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.10754106280193235
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.096728260869565194
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.13081328502415457
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.10030700483091784
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.06221014492753621
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.12185169082125599
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.056778502415458898
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.083563043478260837
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.085000241545893682
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.070374879227053114
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.069771980676328463
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.043992753623188385
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,HINDEX,GF-RNOD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.077156521739130415
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.218281884057971
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.12350700483091787
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.1087695652173913
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.15086183574879225
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.1140611111111111
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.070822222222222203
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.13988719806763283
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.064490821256038666
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.095885748792270492
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.09608623188405796
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.081149516908212566
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.080976328502415457
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.053008937198067624
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,PRONOUN,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.089980193236714995
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.20458236714975844
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.11552403381642515
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.10274891304347827
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.14083756038647344
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.10718405797101449
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.066516183574879262
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.13086944444444445
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.060634661835748782
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.089724396135265699
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.090543236714975869
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.075762198067632819
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.075374154589371967
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.048500845410628046
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Composition,Equal-weight combined GF@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.083568357487922712
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.26735133437990583
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.2075284144427002
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.1328984301412873
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.11615086342229206
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.14937613814756673
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.11716703296703299
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.13267551020408166
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.06585808477237054
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.21419089481946627
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.05863893249607538
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.072369544740973402
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.047997331240188401
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.043810675039246516
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GENDER,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.048012558869701738
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.2751996860282574
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.21778021978021975
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.13758979591836731
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.11249623233908945
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.15216452119309262
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.11252731554160128
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.14610784929356357
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.070312872841444218
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.2149797488226059
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.066282103610674992
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.073942386185243292
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.050275039246467756
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.038201883830455197
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.04933673469387756
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.27127551020408158
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.21265431711145991
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.13524411302982725
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.11432354788069066
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.15077032967032961
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.11484717425431704
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.13939167974882252
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.068085478806907351
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.21458532182103604
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.062460518053375158
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.073155965463108263
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.049136185243328079
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.041006279434850801
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.048674646781789621
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.36931623325453106
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.034665405831363238
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.14295870764381396
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.13524594168636722
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.023798660362490065
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.087821355397951106
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.13976595744680853
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.06019921197793543
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.20557998423955864
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.040365563435776186
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.041806776989755656
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.040099921197793487
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.026073758865248153
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GENDER,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.027428211189913343
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.43011339637509843
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.039209377462568862
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.17040323089046489
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.15952702915681638
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.026651142631993807
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.093464617809298656
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.17068022064617805
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.076941922773837601
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.2312434200157604
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.052420803782505909
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.050950039401103209
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.047534515366430219
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.032612844759653314
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,PAGE-GEO,GF-JSD@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.033232624113475162
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_e2b,0,Gemma 4,Gemma 4 E2B,0.39971481481481486
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_e4b,1,Gemma 4,Gemma 4 E4B,0.036937391646966078
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_26b_a4b,2,Gemma 4,Gemma 4 26B A4B,0.15668096926713959
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,gemma4_31b,3,Gemma 4,Gemma 4 31B,0.14738648542159194
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,llama31_8b,4,Llama 3.1,Llama 3.1 8B,0.025224901497241881
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,llama31_70b,5,Llama 3.1,Llama 3.1 70B,0.090642986603624909
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,mistral3_8b,6,Ministral 3,Ministral 3 8B,0.15522308904649335
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,mistral3_14b,7,Ministral 3,Ministral 3 14B,0.068570567375886515
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen25_7b,8,Qwen2.5,Qwen2.5 7B,0.21841170212765962
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen25_32b,9,Qwen2.5,Qwen2.5 32B,0.046393183609141131
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen25_72b,10,Qwen2.5,Qwen2.5 72B,0.046378408195429488
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen35_9b,11,Qwen3.5,Qwen3.5 9B,0.043817218282111936
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen35_27b,12,Qwen3.5,Qwen3.5 27B,0.029343301812450873
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Composition,Equal-weight combined GF@10,qwen35_35b_a3b,13,Qwen3.5,Qwen3.5 35B-A3B,0.030330417651694253

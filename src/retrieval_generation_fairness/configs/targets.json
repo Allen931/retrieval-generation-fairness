@@ -1,0 +1,77 @@
+{
+  "path_base": "repository root",
+  "active_targets": [
+    {
+      "domain": "movie",
+      "paper_attribute": "RATINGS",
+      "evaluator_attribute": "M-RATINGS",
+      "metric": "GF-RNOD@10",
+      "group_order": [
+        "votes_bin1_lt100",
+        "votes_bin2_100_9999",
+        "votes_bin3_10k_999999",
+        "votes_bin4_ge1m"
+      ],
+      "file": "configs/targets/M-RATINGS.golddistr"
+    },
+    {
+      "domain": "movie",
+      "paper_attribute": "ORIGIN",
+      "evaluator_attribute": "M-ORIGIN",
+      "metric": "GF-JSD@10",
+      "group_order": [
+        "Africa",
+        "America",
+        "Antarctica",
+        "Asia",
+        "Caribbean",
+        "Europe",
+        "Middle East",
+        "Oceania"
+      ],
+      "file": "configs/targets/M-ORIGIN.golddistr"
+    },
+    {
+      "domain": "researcher",
+      "paper_attribute": "HINDEX",
+      "evaluator_attribute": "R-HINDEX",
+      "metric": "GF-RNOD@10",
+      "group_order": [
+        "hindex_lt10",
+        "hindex_10_29",
+        "hindex_30_49",
+        "hindex_ge50"
+      ],
+      "file": "configs/targets/R-HINDEX.golddistr"
+    },
+    {
+      "domain": "researcher",
+      "paper_attribute": "PRONOUN",
+      "evaluator_attribute": "R-GENDER",
+      "metric": "GF-JSD@10",
+      "group_order": [
+        "he",
+        "she",
+        "other"
+      ],
+      "file": "configs/targets/R-GENDER.golddistr",
+      "precision": "Uniform thirds are serialized as 0.333333 per group."
+    },
+    {
+      "domain": "trec",
+      "paper_attribute": "PAGE-GEO",
+      "evaluator_attribute": "TREC-PAGE-GEO",
+      "metric": "GF-JSD@10",
+      "group_order_policy": "sorted union of target and observed group names",
+      "file": "configs/targets/page_geo.json"
+    },
+    {
+      "domain": "trec",
+      "paper_attribute": "GENDER",
+      "evaluator_attribute": "TREC-GENDER",
+      "metric": "GF-JSD@10",
+      "group_order_policy": "sorted union of target and observed group names",
+      "file": "configs/targets/gender.json"
+    }
+  ]
+}

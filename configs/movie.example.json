@@ -1,0 +1,22 @@
+{
+  "domain": "movie",
+  "dataset": "FairWeb-1",
+  "model": "qwen35_9b",
+  "run": "my-retrieval-run",
+  "inputs": {
+    "runfile_path": "../inputs/external/movie/runfile.txt",
+    "queries_path": "../inputs/external/movie/queries.jsonl",
+    "relevance_path": "../inputs/annotations/fairweb1/movie.relevant.csv",
+    "html_root": "../inputs/external/movie/html",
+    "movie_index_path": "../inputs/external/movie/movie-index.csv",
+    "movie_wiki_root": "../inputs/external/movie/wiki",
+    "ntcir_dir": "../inputs/tools/NTCIREVAL"
+  },
+  "top_k": 10,
+  "cutoff": 10,
+  "api_base": "http://127.0.0.1:8000/v1",
+  "generation": {
+    "max_new_tokens": 512,
+    "temperature": 0.0
+  }
+}

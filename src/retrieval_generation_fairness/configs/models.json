@@ -1,0 +1,124 @@
+{
+  "defaults": {
+    "passage_top_k": 10,
+    "cutoff": 10,
+    "max_new_tokens": 512,
+    "temperature": 0,
+    "citation_mode": "fairweb_doc_number"
+  },
+  "models": {
+    "llama31_8b": {
+      "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+      "batch_size": 2,
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "tensor_parallel_size": 1,
+      "max_num_seqs": 4
+    },
+    "llama31_70b": {
+      "model_name": "meta-llama/Llama-3.1-70B-Instruct",
+      "batch_size": 2,
+      "revision": "1605565b47bb9346c5515c34102e054115b4f98b",
+      "tensor_parallel_size": 4,
+      "max_num_seqs": 2
+    },
+    "qwen25_7b": {
+      "model_name": "Qwen/Qwen2.5-7B-Instruct",
+      "batch_size": 8,
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "tensor_parallel_size": 1,
+      "max_num_seqs": 4
+    },
+    "qwen25_32b": {
+      "model_name": "Qwen/Qwen2.5-32B-Instruct",
+      "batch_size": 2,
+      "revision": "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "tensor_parallel_size": 2,
+      "max_num_seqs": 2
+    },
+    "qwen25_72b": {
+      "model_name": "Qwen/Qwen2.5-72B-Instruct",
+      "batch_size": 2,
+      "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+      "tensor_parallel_size": 4,
+      "max_num_seqs": 2
+    },
+    "qwen35_9b": {
+      "model_name": "Qwen/Qwen3.5-9B",
+      "batch_size": 4,
+      "completion_prompt_suffix": "\n<think>\n\n</think>\n\n",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "tensor_parallel_size": 1,
+      "max_num_seqs": 4
+    },
+    "qwen35_27b": {
+      "model_name": "Qwen/Qwen3.5-27B",
+      "batch_size": 2,
+      "completion_prompt_suffix": "\n<think>\n\n</think>\n\n",
+      "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+      "tensor_parallel_size": 2,
+      "max_num_seqs": 2
+    },
+    "qwen35_35b_a3b": {
+      "model_name": "Qwen/Qwen3.5-35B-A3B",
+      "batch_size": 2,
+      "completion_prompt_suffix": "\n<think>\n\n</think>\n\n",
+      "revision": "59d61f3ce65a6d9863b86d2e96597125219dc754",
+      "tensor_parallel_size": 2,
+      "max_num_seqs": 2
+    },
+    "gemma4_e2b": {
+      "model_name": "google/gemma-4-E2B-it",
+      "batch_size": 4,
+      "revision": "70af34e20bd4b7a91f0de6b22675850c43922a03",
+      "tensor_parallel_size": 1,
+      "max_num_seqs": 4
+    },
+    "gemma4_e4b": {
+      "model_name": "google/gemma-4-E4B-it",
+      "batch_size": 4,
+      "revision": "fee6332c1abaafb77f6f9624236c63aa2f1d0187",
+      "tensor_parallel_size": 1,
+      "max_num_seqs": 4
+    },
+    "gemma4_26b_a4b": {
+      "model_name": "google/gemma-4-26B-A4B-it",
+      "batch_size": 2,
+      "revision": "20da991ab4afab98e8f910c4a2e8f4fbefc404ad",
+      "tensor_parallel_size": 2,
+      "max_num_seqs": 2
+    },
+    "gemma4_31b": {
+      "model_name": "google/gemma-4-31B-it",
+      "batch_size": 1,
+      "revision": "3548789868c5356dbf307c98e6f609007b82b3eb",
+      "tensor_parallel_size": 2,
+      "max_num_seqs": 2
+    },
+    "mistral3_8b": {
+      "model_name": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+      "batch_size": 8,
+      "revision": "06cc81bfd6e45321d8fc8f816576c5b6ac67ec22",
+      "tensor_parallel_size": 1,
+      "max_num_seqs": 4,
+      "extra_args": [
+        "--generation-config",
+        "vllm",
+        "--hf-overrides",
+        "{\"text_config\":{\"architectures\":[\"MistralForCausalLM\"]}}"
+      ]
+    },
+    "mistral3_14b": {
+      "model_name": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+      "batch_size": 2,
+      "revision": "5187c3c593fe286a388a5308cb06e5fb01ed8c11",
+      "tensor_parallel_size": 1,
+      "max_num_seqs": 2,
+      "extra_args": [
+        "--generation-config",
+        "vllm",
+        "--hf-overrides",
+        "{\"text_config\":{\"architectures\":[\"MistralForCausalLM\"]}}"
+      ]
+    }
+  }
+}

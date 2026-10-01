@@ -1,0 +1,23 @@
+{
+  "domain": "trec",
+  "dataset": "TREC21",
+  "model": "qwen35_9b",
+  "run": "my-retrieval-run",
+  "inputs": {
+    "runfile_path": "../inputs/external/trec/runfile.txt",
+    "topics_path": "../inputs/external/trec/topics.jsonl",
+    "corpus_path": "../inputs/external/trec/corpus.jsonl",
+    "labels_path": "../inputs/external/trec/labels.jsonl",
+    "qrels_path": "../inputs/external/trec/qrels.txt",
+    "page_geo_target_path": "targets/page_geo.json",
+    "gender_target_path": "targets/gender.json",
+    "ntcir_dir": "../inputs/tools/NTCIREVAL"
+  },
+  "top_k": 10,
+  "cutoff": 10,
+  "api_base": "http://127.0.0.1:8000/v1",
+  "generation": {
+    "max_new_tokens": 512,
+    "temperature": 0.0
+  }
+}

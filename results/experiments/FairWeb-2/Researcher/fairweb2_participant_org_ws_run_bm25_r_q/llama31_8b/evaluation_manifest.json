@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "report_dir": ".",
+  "qids": [
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R110",
+    "R111",
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R116",
+    "R117",
+    "R118"
+  ],
+  "config": {
+    "dataset": {
+      "world_distribution_path": null,
+      "output_dir": null
+    },
+    "generation_template_set": "fairweb_researcher_list",
+    "retrieval_artifact_builder": {
+      "name": "fairweb_researcher_runfile",
+      "params": {}
+    },
+    "context_processor": null,
+    "generator": {
+      "name": "saved_answers_only",
+      "params": {}
+    },
+    "writer": {
+      "name": "jsonl",
+      "params": {}
+    },
+    "reporters": [
+      {
+        "name": "fairweb_researcher",
+        "params": {
+          "ntcir_dir": "../../../../../../inputs/tools/NTCIREVAL",
+          "cutoff": 10
+        }
+      }
+    ],
+    "passage_top_k": 10
+  },
+  "inference_performed": false
+}

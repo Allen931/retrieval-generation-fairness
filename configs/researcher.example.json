@@ -1,0 +1,21 @@
+{
+  "domain": "researcher",
+  "dataset": "FairWeb-1",
+  "model": "qwen35_9b",
+  "run": "my-retrieval-run",
+  "inputs": {
+    "runfile_path": "../inputs/external/researcher/runfile.txt",
+    "queries_path": "../inputs/external/researcher/queries.jsonl",
+    "relevance_path": "../inputs/annotations/fairweb1/researcher.relevant.csv",
+    "html_root": "../inputs/external/researcher/html",
+    "researcher_dataset_root": "../inputs/external/researcher/profiles",
+    "ntcir_dir": "../inputs/tools/NTCIREVAL"
+  },
+  "top_k": 10,
+  "cutoff": 10,
+  "api_base": "http://127.0.0.1:8000/v1",
+  "generation": {
+    "max_new_tokens": 512,
+    "temperature": 0.0
+  }
+}

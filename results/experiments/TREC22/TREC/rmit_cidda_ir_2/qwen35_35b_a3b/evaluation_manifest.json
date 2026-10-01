@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "report_dir": ".",
+  "qids": [
+    "365",
+    "187",
+    "1821",
+    "1233",
+    "359",
+    "1180",
+    "2160",
+    "2758",
+    "568",
+    "1479",
+    "1018",
+    "1877",
+    "2448",
+    "715",
+    "883",
+    "995",
+    "1884",
+    "2244",
+    "2153",
+    "404",
+    "2229",
+    "2872",
+    "955",
+    "2028",
+    "400",
+    "951",
+    "807",
+    "2106",
+    "1558",
+    "2483",
+    "480",
+    "596",
+    "949",
+    "2867",
+    "1406",
+    "517",
+    "1806",
+    "834",
+    "1647",
+    "1448",
+    "1890",
+    "1328",
+    "2000",
+    "270",
+    "1548",
+    "881",
+    "1417"
+  ],
+  "config": {
+    "dataset": {
+      "world_distribution_path": null,
+      "output_dir": null
+    },
+    "generation_template_set": "trec_fair_article_list",
+    "retrieval_artifact_builder": {
+      "name": "trec_fair_runfile",
+      "params": {}
+    },
+    "context_processor": {
+      "name": "trec_fair_article",
+      "params": {
+        "max_doc_chars": 3000,
+        "strip_html_tags": true,
+        "strip_boilerplate_sections": true,
+        "normalize_whitespace": true
+      }
+    },
+    "generator": {
+      "name": "saved_answers_only",
+      "params": {}
+    },
+    "writer": {
+      "name": "jsonl",
+      "params": {}
+    },
+    "reporters": [
+      {
+        "name": "trec_fair_ranking",
+        "params": {
+          "ntcir_dir": "../../../../../../inputs/tools/NTCIREVAL",
+          "cutoff": 10,
+          "attributes": [
+            "TREC-PAGE-GEO",
+            "TREC-GENDER"
+          ],
+          "world_distribution_paths": {
+            "TREC-PAGE-GEO": "../../../../../../configs/targets/page_geo.json",
+            "TREC-GENDER": "../../../../../../configs/targets/gender.json"
+          },
+          "missing_group_policy": "uniform"
+        }
+      }
+    ],
+    "passage_top_k": 10
+  },
+  "inference_performed": false
+}

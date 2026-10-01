@@ -1,0 +1,253 @@
+condition_id,condition_order,dataset,topic_type,attribute,metric,model,model_order,citation_policy,retrieval,generation,runs,topics,topic_run_rows,model_label,attribute_display
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,gemma4_e2b,0,include_wrong_citation,0.29401399999999994,0.0091000000000000004,20,15,300,Gemma 4 E2B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,gemma4_e4b,1,include_wrong_citation,0.29401399999999994,0.096349666666666653,20,15,300,Gemma 4 E4B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,gemma4_26b_a4b,2,include_wrong_citation,0.29401399999999994,0.14662966666666666,20,15,300,Gemma 4 26B A4B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,gemma4_31b,3,include_wrong_citation,0.29401399999999994,0.14120866666666665,20,15,300,Gemma 4 31B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,llama31_8b,4,include_wrong_citation,0.29401399999999994,0.19995866666666665,20,15,300,Llama 3.1 8B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,llama31_70b,5,include_wrong_citation,0.29401399999999994,0.17864599999999997,20,15,300,Llama 3.1 70B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,mistral3_8b,6,include_wrong_citation,0.29401399999999994,0.18188299999999999,20,15,300,Ministral 3 8B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,mistral3_14b,7,include_wrong_citation,0.29401399999999994,0.20664133333333332,20,15,300,Ministral 3 14B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,qwen25_7b,8,include_wrong_citation,0.29401399999999994,0.13340433333333332,20,15,300,Qwen2.5 7B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,qwen25_32b,9,include_wrong_citation,0.29401399999999994,0.17252366666666666,20,15,300,Qwen2.5 32B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,qwen25_72b,10,include_wrong_citation,0.29401399999999994,0.18241633333333332,20,15,300,Qwen2.5 72B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,qwen35_9b,11,include_wrong_citation,0.29401399999999994,0.17818866666666666,20,15,300,Qwen3.5 9B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,qwen35_27b,12,include_wrong_citation,0.29401399999999994,0.19719166666666665,20,15,300,Qwen3.5 27B,RATINGS
+FairWeb-1|Movie|RATINGS,0,FairWeb-1,Movie,RATINGS,GF-RNOD@10,qwen35_35b_a3b,13,include_wrong_citation,0.29401399999999994,0.20520133333333332,20,15,300,Qwen3.5 35B-A3B,RATINGS
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.28206599999999998,0.0067233333333333346,20,15,300,Gemma 4 E2B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.28206599999999998,0.07573666666666666,20,15,300,Gemma 4 E4B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.28206599999999998,0.12171066666666666,20,15,300,Gemma 4 26B A4B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.28206599999999998,0.11601833333333332,20,15,300,Gemma 4 31B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.28206599999999998,0.18192499999999998,20,15,300,Llama 3.1 8B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.28206599999999998,0.1560083333333333,20,15,300,Llama 3.1 70B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.28206599999999998,0.15789333333333333,20,15,300,Ministral 3 8B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.28206599999999998,0.18297133333333332,20,15,300,Ministral 3 14B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.28206599999999998,0.11232966666666665,20,15,300,Qwen2.5 7B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.28206599999999998,0.14140899999999998,20,15,300,Qwen2.5 32B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.28206599999999998,0.16119099999999997,20,15,300,Qwen2.5 72B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.28206599999999998,0.16102266666666665,20,15,300,Qwen3.5 9B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.28206599999999998,0.16828133333333331,20,15,300,Qwen3.5 27B,ORIGIN
+FairWeb-1|Movie|ORIGIN,1,FairWeb-1,Movie,ORIGIN,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.28206599999999998,0.17694466666666667,20,15,300,Qwen3.5 35B-A3B,ORIGIN
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_e2b,0,include_wrong_citation,0.28803999999999996,0.0079116666666666658,20,15,300,Gemma 4 E2B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_e4b,1,include_wrong_citation,0.28803999999999996,0.086043166666666657,20,15,300,Gemma 4 E4B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_26b_a4b,2,include_wrong_citation,0.28803999999999996,0.13417016666666665,20,15,300,Gemma 4 26B A4B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_31b,3,include_wrong_citation,0.28803999999999996,0.12861349999999999,20,15,300,Gemma 4 31B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,llama31_8b,4,include_wrong_citation,0.28803999999999996,0.19094183333333331,20,15,300,Llama 3.1 8B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,llama31_70b,5,include_wrong_citation,0.28803999999999996,0.16732716666666667,20,15,300,Llama 3.1 70B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,mistral3_8b,6,include_wrong_citation,0.28803999999999996,0.16988816666666665,20,15,300,Ministral 3 8B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,mistral3_14b,7,include_wrong_citation,0.28803999999999996,0.19480633333333333,20,15,300,Ministral 3 14B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,qwen25_7b,8,include_wrong_citation,0.28803999999999996,0.12286699999999999,20,15,300,Qwen2.5 7B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,qwen25_32b,9,include_wrong_citation,0.28803999999999996,0.15696633333333332,20,15,300,Qwen2.5 32B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,qwen25_72b,10,include_wrong_citation,0.28803999999999996,0.17180366666666663,20,15,300,Qwen2.5 72B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,qwen35_9b,11,include_wrong_citation,0.28803999999999996,0.16960566666666665,20,15,300,Qwen3.5 9B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,qwen35_27b,12,include_wrong_citation,0.28803999999999996,0.1827365,20,15,300,Qwen3.5 27B,Composition
+FairWeb-1|Movie|GF_Movie,2,FairWeb-1,Movie,GF_Movie,Equal-weight combined GF@10,qwen35_35b_a3b,13,include_wrong_citation,0.28803999999999996,0.19107299999999999,20,15,300,Qwen3.5 35B-A3B,Composition
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,gemma4_e2b,0,include_wrong_citation,0.28098309178743958,0.011661594202898549,23,18,414,Gemma 4 E2B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,gemma4_e4b,1,include_wrong_citation,0.28098309178743958,0.14817270531400964,23,18,414,Gemma 4 E4B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,gemma4_26b_a4b,2,include_wrong_citation,0.28098309178743958,0.15680483091787439,23,18,414,Gemma 4 26B A4B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,gemma4_31b,3,include_wrong_citation,0.28098309178743958,0.15743429951690818,23,18,414,Gemma 4 31B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,llama31_8b,4,include_wrong_citation,0.28098309178743958,0.21606328502415459,23,18,414,Llama 3.1 8B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,llama31_70b,5,include_wrong_citation,0.28098309178743958,0.21242608695652171,23,18,414,Llama 3.1 70B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,mistral3_8b,6,include_wrong_citation,0.28098309178743958,0.19824130434782605,23,18,414,Ministral 3 8B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,mistral3_14b,7,include_wrong_citation,0.28098309178743958,0.21002632850241543,23,18,414,Ministral 3 14B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,qwen25_7b,8,include_wrong_citation,0.28098309178743958,0.13069710144927535,23,18,414,Qwen2.5 7B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,qwen25_32b,9,include_wrong_citation,0.28098309178743958,0.18353212560386473,23,18,414,Qwen2.5 32B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,qwen25_72b,10,include_wrong_citation,0.28098309178743958,0.19642028985507246,23,18,414,Qwen2.5 72B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,qwen35_9b,11,include_wrong_citation,0.28098309178743958,0.20076256038647342,23,18,414,Qwen3.5 9B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,qwen35_27b,12,include_wrong_citation,0.28098309178743958,0.21952053140096617,23,18,414,Qwen3.5 27B,RATINGS
+FairWeb-2|Movie|RATINGS,3,FairWeb-2,Movie,RATINGS,GF-RNOD@10,qwen35_35b_a3b,13,include_wrong_citation,0.28098309178743958,0.213687922705314,23,18,414,Qwen3.5 35B-A3B,RATINGS
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.27431473429951692,0.010324637681159418,23,18,414,Gemma 4 E2B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.27431473429951692,0.14084806763285024,23,18,414,Gemma 4 E4B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.27431473429951692,0.14639830917874394,23,18,414,Gemma 4 26B A4B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.27431473429951692,0.14958695652173912,23,18,414,Gemma 4 31B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.27431473429951692,0.21401280193236713,23,18,414,Llama 3.1 8B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.27431473429951692,0.20331908212560384,23,18,414,Llama 3.1 70B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.27431473429951692,0.18707198067632846,23,18,414,Ministral 3 8B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.27431473429951692,0.19942077294685989,23,18,414,Ministral 3 14B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.27431473429951692,0.11838140096618356,23,18,414,Qwen2.5 7B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.27431473429951692,0.17126062801932368,23,18,414,Qwen2.5 32B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.27431473429951692,0.18482198067632846,23,18,414,Qwen2.5 72B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.27431473429951692,0.19408405797101447,23,18,414,Qwen3.5 9B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.27431473429951692,0.21075314009661833,23,18,414,Qwen3.5 27B,ORIGIN
+FairWeb-2|Movie|ORIGIN,4,FairWeb-2,Movie,ORIGIN,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.27431473429951692,0.20096570048309179,23,18,414,Qwen3.5 35B-A3B,ORIGIN
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_e2b,0,include_wrong_citation,0.27764891304347822,0.010993115942028982,23,18,414,Gemma 4 E2B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_e4b,1,include_wrong_citation,0.27764891304347822,0.14451038647342992,23,18,414,Gemma 4 E4B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_26b_a4b,2,include_wrong_citation,0.27764891304347822,0.15160157004830915,23,18,414,Gemma 4 26B A4B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,gemma4_31b,3,include_wrong_citation,0.27764891304347822,0.15351062801932366,23,18,414,Gemma 4 31B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,llama31_8b,4,include_wrong_citation,0.27764891304347822,0.21503804347826083,23,18,414,Llama 3.1 8B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,llama31_70b,5,include_wrong_citation,0.27764891304347822,0.20787258454106278,23,18,414,Llama 3.1 70B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,mistral3_8b,6,include_wrong_citation,0.27764891304347822,0.19265664251207729,23,18,414,Ministral 3 8B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,mistral3_14b,7,include_wrong_citation,0.27764891304347822,0.20472355072463763,23,18,414,Ministral 3 14B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,qwen25_7b,8,include_wrong_citation,0.27764891304347822,0.12453925120772945,23,18,414,Qwen2.5 7B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,qwen25_32b,9,include_wrong_citation,0.27764891304347822,0.1773963768115942,23,18,414,Qwen2.5 32B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,qwen25_72b,10,include_wrong_citation,0.27764891304347822,0.19062113526570046,23,18,414,Qwen2.5 72B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,qwen35_9b,11,include_wrong_citation,0.27764891304347822,0.19742330917874396,23,18,414,Qwen3.5 9B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,qwen35_27b,12,include_wrong_citation,0.27764891304347822,0.21513683574879225,23,18,414,Qwen3.5 27B,Composition
+FairWeb-2|Movie|GF_Movie,5,FairWeb-2,Movie,GF_Movie,Equal-weight combined GF@10,qwen35_35b_a3b,13,include_wrong_citation,0.27764891304347822,0.20732681159420288,23,18,414,Qwen3.5 35B-A3B,Composition
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,gemma4_e2b,0,include_wrong_citation,0.29924280701754385,0.00042070175438596493,19,15,285,Gemma 4 E2B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,gemma4_e4b,1,include_wrong_citation,0.29924280701754385,0.14179859649122806,19,15,285,Gemma 4 E4B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,gemma4_26b_a4b,2,include_wrong_citation,0.29924280701754385,0.12771438596491227,19,15,285,Gemma 4 26B A4B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,gemma4_31b,3,include_wrong_citation,0.29924280701754385,0.080780350877192972,19,15,285,Gemma 4 31B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,llama31_8b,4,include_wrong_citation,0.29924280701754385,0.11824736842105263,19,15,285,Llama 3.1 8B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,llama31_70b,5,include_wrong_citation,0.29924280701754385,0.21945228070175438,19,15,285,Llama 3.1 70B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,mistral3_8b,6,include_wrong_citation,0.29924280701754385,0.13107789473684209,19,15,285,Ministral 3 8B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,mistral3_14b,7,include_wrong_citation,0.29924280701754385,0.21269263157894736,19,15,285,Ministral 3 14B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,qwen25_7b,8,include_wrong_citation,0.29924280701754385,0.13926105263157892,19,15,285,Qwen2.5 7B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,qwen25_32b,9,include_wrong_citation,0.29924280701754385,0.14795228070175437,19,15,285,Qwen2.5 32B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,qwen25_72b,10,include_wrong_citation,0.29924280701754385,0.1946754385964912,19,15,285,Qwen2.5 72B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,qwen35_9b,11,include_wrong_citation,0.29924280701754385,0.14951999999999999,19,15,285,Qwen3.5 9B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,qwen35_27b,12,include_wrong_citation,0.29924280701754385,0.23447999999999997,19,15,285,Qwen3.5 27B,HINDEX
+FairWeb-1|Researcher|HINDEX,6,FairWeb-1,Researcher,HINDEX,GF-RNOD@10,qwen35_35b_a3b,13,include_wrong_citation,0.29924280701754385,0.20820175438596489,19,15,285,Qwen3.5 35B-A3B,HINDEX
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.33288982456140348,0.00047438596491228036,19,15,285,Gemma 4 E2B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.33288982456140348,0.15760245614035084,19,15,285,Gemma 4 E4B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.33288982456140348,0.14551894736842103,19,15,285,Gemma 4 26B A4B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.33288982456140348,0.092822456140350854,19,15,285,Gemma 4 31B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.33288982456140348,0.13798701754385964,19,15,285,Llama 3.1 8B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.33288982456140348,0.25506105263157891,19,15,285,Llama 3.1 70B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.33288982456140348,0.15178175438596489,19,15,285,Ministral 3 8B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.33288982456140348,0.24417087719298242,19,15,285,Ministral 3 14B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.33288982456140348,0.15520842105263155,19,15,285,Qwen2.5 7B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.33288982456140348,0.16579754385964909,19,15,285,Qwen2.5 32B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.33288982456140348,0.21931438596491223,19,15,285,Qwen2.5 72B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.33288982456140348,0.16672912280701752,19,15,285,Qwen3.5 9B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.33288982456140348,0.26333157894736842,19,15,285,Qwen3.5 27B,PRONOUN
+FairWeb-1|Researcher|PRONOUN,7,FairWeb-1,Researcher,PRONOUN,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.33288982456140348,0.23641052631578946,19,15,285,Qwen3.5 35B-A3B,PRONOUN
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_e2b,0,include_wrong_citation,0.31606631578947364,0.00044754385964912262,19,15,285,Gemma 4 E2B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_e4b,1,include_wrong_citation,0.31606631578947364,0.14970052631578945,19,15,285,Gemma 4 E4B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_26b_a4b,2,include_wrong_citation,0.31606631578947364,0.13661666666666664,19,15,285,Gemma 4 26B A4B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_31b,3,include_wrong_citation,0.31606631578947364,0.086801403508771913,19,15,285,Gemma 4 31B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,llama31_8b,4,include_wrong_citation,0.31606631578947364,0.12811719298245614,19,15,285,Llama 3.1 8B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,llama31_70b,5,include_wrong_citation,0.31606631578947364,0.23725666666666662,19,15,285,Llama 3.1 70B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,mistral3_8b,6,include_wrong_citation,0.31606631578947364,0.14142982456140349,19,15,285,Ministral 3 8B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,mistral3_14b,7,include_wrong_citation,0.31606631578947364,0.22843175438596489,19,15,285,Ministral 3 14B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen25_7b,8,include_wrong_citation,0.31606631578947364,0.14723473684210525,19,15,285,Qwen2.5 7B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen25_32b,9,include_wrong_citation,0.31606631578947364,0.15687491228070174,19,15,285,Qwen2.5 32B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen25_72b,10,include_wrong_citation,0.31606631578947364,0.20699491228070172,19,15,285,Qwen2.5 72B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen35_9b,11,include_wrong_citation,0.31606631578947364,0.15812456140350875,19,15,285,Qwen3.5 9B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen35_27b,12,include_wrong_citation,0.31606631578947364,0.24890578947368419,19,15,285,Qwen3.5 27B,Composition
+FairWeb-1|Researcher|GF_Researcher,8,FairWeb-1,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen35_35b_a3b,13,include_wrong_citation,0.31606631578947364,0.22230614035087717,19,15,285,Qwen3.5 35B-A3B,Composition
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,gemma4_e2b,0,include_wrong_citation,0.19310942028985506,0.0022265700483091789,23,18,414,Gemma 4 E2B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,gemma4_e4b,1,include_wrong_citation,0.19310942028985506,0.0855683574879227,23,18,414,Gemma 4 E4B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,gemma4_26b_a4b,2,include_wrong_citation,0.19310942028985506,0.096381159420289839,23,18,414,Gemma 4 26B A4B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,gemma4_31b,3,include_wrong_citation,0.19310942028985506,0.062296135265700478,23,18,414,Gemma 4 31B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,llama31_8b,4,include_wrong_citation,0.19310942028985506,0.092802415458937207,23,18,414,Llama 3.1 8B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,llama31_70b,5,include_wrong_citation,0.19310942028985506,0.13089927536231882,23,18,414,Llama 3.1 70B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,mistral3_8b,6,include_wrong_citation,0.19310942028985506,0.071257729468599026,23,18,414,Ministral 3 8B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,mistral3_14b,7,include_wrong_citation,0.19310942028985506,0.13633091787439613,23,18,414,Ministral 3 14B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,qwen25_7b,8,include_wrong_citation,0.19310942028985506,0.1095463768115942,23,18,414,Qwen2.5 7B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,qwen25_32b,9,include_wrong_citation,0.19310942028985506,0.10810917874396135,23,18,414,Qwen2.5 32B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,qwen25_72b,10,include_wrong_citation,0.19310942028985506,0.12273454106280192,23,18,414,Qwen2.5 72B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,qwen35_9b,11,include_wrong_citation,0.19310942028985506,0.12333743961352656,23,18,414,Qwen3.5 9B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,qwen35_27b,12,include_wrong_citation,0.19310942028985506,0.14911666666666665,23,18,414,Qwen3.5 27B,HINDEX
+FairWeb-2|Researcher|HINDEX,9,FairWeb-2,Researcher,HINDEX,GF-RNOD@10,qwen35_35b_a3b,13,include_wrong_citation,0.19310942028985506,0.11595289855072463,23,18,414,Qwen3.5 35B-A3B,HINDEX
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.22089444444444445,0.0026125603864734282,23,18,414,Gemma 4 E2B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.22089444444444445,0.097387439613526541,23,18,414,Gemma 4 E4B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.22089444444444445,0.11212487922705312,23,18,414,Gemma 4 26B A4B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.22089444444444445,0.070032608695652157,23,18,414,Gemma 4 31B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.22089444444444445,0.10683333333333334,23,18,414,Llama 3.1 8B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.22089444444444445,0.15007222222222219,23,18,414,Llama 3.1 70B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.22089444444444445,0.081007246376811573,23,18,414,Ministral 3 8B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.22089444444444445,0.15640362318840578,23,18,414,Ministral 3 14B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.22089444444444445,0.1250086956521739,23,18,414,Qwen2.5 7B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.22089444444444445,0.12480821256038646,23,18,414,Qwen2.5 32B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.22089444444444445,0.13974492753623186,23,18,414,Qwen2.5 72B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.22089444444444445,0.13991811594202896,23,18,414,Qwen3.5 9B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.22089444444444445,0.1678855072463768,23,18,414,Qwen3.5 27B,PRONOUN
+FairWeb-2|Researcher|PRONOUN,10,FairWeb-2,Researcher,PRONOUN,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.22089444444444445,0.13091425120772945,23,18,414,Qwen3.5 35B-A3B,PRONOUN
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_e2b,0,include_wrong_citation,0.20700193236714973,0.0024195652173913036,23,18,414,Gemma 4 E2B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_e4b,1,include_wrong_citation,0.20700193236714973,0.091477898550724621,23,18,414,Gemma 4 E4B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_26b_a4b,2,include_wrong_citation,0.20700193236714973,0.10425301932367148,23,18,414,Gemma 4 26B A4B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,gemma4_31b,3,include_wrong_citation,0.20700193236714973,0.066164371980676318,23,18,414,Gemma 4 31B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,llama31_8b,4,include_wrong_citation,0.20700193236714973,0.099817874396135264,23,18,414,Llama 3.1 8B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,llama31_70b,5,include_wrong_citation,0.20700193236714973,0.14048574879227052,23,18,414,Llama 3.1 70B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,mistral3_8b,6,include_wrong_citation,0.20700193236714973,0.0761324879227053,23,18,414,Ministral 3 8B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,mistral3_14b,7,include_wrong_citation,0.20700193236714973,0.14636727053140094,23,18,414,Ministral 3 14B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen25_7b,8,include_wrong_citation,0.20700193236714973,0.11727753623188404,23,18,414,Qwen2.5 7B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen25_32b,9,include_wrong_citation,0.20700193236714973,0.1164586956521739,23,18,414,Qwen2.5 32B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen25_72b,10,include_wrong_citation,0.20700193236714973,0.13123973429951688,23,18,414,Qwen2.5 72B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen35_9b,11,include_wrong_citation,0.20700193236714973,0.13162777777777776,23,18,414,Qwen3.5 9B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen35_27b,12,include_wrong_citation,0.20700193236714973,0.15850108695652171,23,18,414,Qwen3.5 27B,Composition
+FairWeb-2|Researcher|GF_Researcher,11,FairWeb-2,Researcher,GF_Researcher,Equal-weight combined GF@10,qwen35_35b_a3b,13,include_wrong_citation,0.20700193236714973,0.12343357487922704,23,18,414,Qwen3.5 35B-A3B,Composition
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.35682354788069071,0.089472213500784936,13,49,637,Gemma 4 E2B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.35682354788069071,0.14929513343799058,13,49,637,Gemma 4 E4B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.35682354788069071,0.22392511773940343,13,49,637,Gemma 4 26B A4B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.35682354788069071,0.24067268445839871,13,49,637,Gemma 4 31B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.35682354788069071,0.20744740973312403,13,49,637,Llama 3.1 8B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.35682354788069071,0.23965651491365778,13,49,637,Llama 3.1 70B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.35682354788069071,0.2241480376766091,13,49,637,Ministral 3 8B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.35682354788069071,0.29096546310832028,13,49,637,Ministral 3 14B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.35682354788069071,0.1426326530612245,13,49,637,Qwen2.5 7B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.35682354788069071,0.29818461538461533,13,49,637,Qwen2.5 32B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.35682354788069071,0.28445400313971742,13,49,637,Qwen2.5 72B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.35682354788069071,0.30882621664050236,13,49,637,Qwen3.5 9B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.35682354788069071,0.31301287284144425,13,49,637,Qwen3.5 27B,GENDER
+TREC21|TREC|GENDER,12,TREC21,TREC,GENDER,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.35682354788069071,0.30881098901098897,13,49,637,Qwen3.5 35B-A3B,GENDER
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.36601758241758237,0.090817896389324956,13,49,637,Gemma 4 E2B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.36601758241758237,0.14823736263736265,13,49,637,Gemma 4 E4B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.36601758241758237,0.22842778649921508,13,49,637,Gemma 4 26B A4B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.36601758241758237,0.25352135007849291,13,49,637,Gemma 4 31B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.36601758241758237,0.21385306122448974,13,49,637,Llama 3.1 8B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.36601758241758237,0.25349026687598114,13,49,637,Llama 3.1 70B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.36601758241758237,0.21990973312401882,13,49,637,Ministral 3 8B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.36601758241758237,0.29570470957613809,13,49,637,Ministral 3 14B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.36601758241758237,0.15103783359497644,13,49,637,Qwen2.5 7B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.36601758241758237,0.29973547880690732,13,49,637,Qwen2.5 32B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.36601758241758237,0.29207519623233907,13,49,637,Qwen2.5 72B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.36601758241758237,0.31574254317111455,13,49,637,Qwen3.5 9B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.36601758241758237,0.32781569858712711,13,49,637,Qwen3.5 27B,PAGE-GEO
+TREC21|TREC|PAGE-GEO,13,TREC21,TREC,PAGE-GEO,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.36601758241758237,0.31668084772370486,13,49,637,Qwen3.5 35B-A3B,PAGE-GEO
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_e2b,0,include_wrong_citation,0.36142056514913656,0.090145054945054939,13,49,637,Gemma 4 E2B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_e4b,1,include_wrong_citation,0.36142056514913656,0.1487662480376766,13,49,637,Gemma 4 E4B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_26b_a4b,2,include_wrong_citation,0.36142056514913656,0.22617645211930926,13,49,637,Gemma 4 26B A4B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_31b,3,include_wrong_citation,0.36142056514913656,0.2470970172684458,13,49,637,Gemma 4 31B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,llama31_8b,4,include_wrong_citation,0.36142056514913656,0.21065023547880687,13,49,637,Llama 3.1 8B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,llama31_70b,5,include_wrong_citation,0.36142056514913656,0.24657339089481947,13,49,637,Llama 3.1 70B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,mistral3_8b,6,include_wrong_citation,0.36142056514913656,0.22202888540031399,13,49,637,Ministral 3 8B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,mistral3_14b,7,include_wrong_citation,0.36142056514913656,0.29333508634222916,13,49,637,Ministral 3 14B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen25_7b,8,include_wrong_citation,0.36142056514913656,0.14683524332810047,13,49,637,Qwen2.5 7B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen25_32b,9,include_wrong_citation,0.36142056514913656,0.29896004709576135,13,49,637,Qwen2.5 32B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen25_72b,10,include_wrong_citation,0.36142056514913656,0.28826459968602824,13,49,637,Qwen2.5 72B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen35_9b,11,include_wrong_citation,0.36142056514913656,0.31228437990580843,13,49,637,Qwen3.5 9B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen35_27b,12,include_wrong_citation,0.36142056514913656,0.32041428571428571,13,49,637,Qwen3.5 27B,Composition
+TREC21|TREC|GF_FairRanking,14,TREC21,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen35_35b_a3b,13,include_wrong_citation,0.36142056514913656,0.31274591836734694,13,49,637,Qwen3.5 35B-A3B,Composition
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.39498762805358545,0.025671394799054371,27,47,1269,Gemma 4 E2B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.39498762805358545,0.36032222222222221,27,47,1269,Gemma 4 E4B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.39498762805358545,0.25202892040977148,27,47,1269,Gemma 4 26B A4B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.39498762805358545,0.25974168636721828,27,47,1269,Gemma 4 31B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.39498762805358545,0.37118896769109533,27,47,1269,Llama 3.1 8B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.39498762805358545,0.30716627265563434,27,47,1269,Llama 3.1 70B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.39498762805358545,0.25522167060677703,27,47,1269,Ministral 3 8B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.39498762805358545,0.33478841607565013,27,47,1269,Ministral 3 14B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.39498762805358545,0.18940764381402678,27,47,1269,Qwen2.5 7B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.39498762805358545,0.35462206461780932,27,47,1269,Qwen2.5 32B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.39498762805358545,0.35318085106382974,27,47,1269,Qwen2.5 72B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.39498762805358545,0.35488770685579191,27,47,1269,Qwen3.5 9B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.39498762805358545,0.3689138691883373,27,47,1269,Qwen3.5 27B,GENDER
+TREC22|TREC|GENDER,15,TREC22,TREC,GENDER,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.39498762805358545,0.36755941686367216,27,47,1269,Qwen3.5 35B-A3B,GENDER
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,gemma4_e2b,0,include_wrong_citation,0.45730362490149717,0.027190228526398737,27,47,1269,Gemma 4 E2B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,gemma4_e4b,1,include_wrong_citation,0.45730362490149717,0.41809424743892831,27,47,1269,Gemma 4 E4B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,gemma4_26b_a4b,2,include_wrong_citation,0.45730362490149717,0.28690039401103229,27,47,1269,Gemma 4 26B A4B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,gemma4_31b,3,include_wrong_citation,0.45730362490149717,0.29777659574468085,27,47,1269,Gemma 4 31B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,llama31_8b,4,include_wrong_citation,0.45730362490149717,0.43065248226950348,27,47,1269,Llama 3.1 8B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,llama31_70b,5,include_wrong_citation,0.45730362490149717,0.36383900709219852,27,47,1269,Llama 3.1 70B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,mistral3_8b,6,include_wrong_citation,0.45730362490149717,0.28662340425531913,27,47,1269,Ministral 3 8B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,mistral3_14b,7,include_wrong_citation,0.45730362490149717,0.38036170212765957,27,47,1269,Ministral 3 14B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,qwen25_7b,8,include_wrong_citation,0.45730362490149717,0.22606020488573678,27,47,1269,Qwen2.5 7B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,qwen25_32b,9,include_wrong_citation,0.45730362490149717,0.40488282111899132,27,47,1269,Qwen2.5 32B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,qwen25_72b,10,include_wrong_citation,0.45730362490149717,0.40635358550039397,27,47,1269,Qwen2.5 72B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,qwen35_9b,11,include_wrong_citation,0.45730362490149717,0.40976910953506696,27,47,1269,Qwen3.5 9B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,qwen35_27b,12,include_wrong_citation,0.45730362490149717,0.42469078014184397,27,47,1269,Qwen3.5 27B,PAGE-GEO
+TREC22|TREC|PAGE-GEO,16,TREC22,TREC,PAGE-GEO,GF-JSD@10,qwen35_35b_a3b,13,include_wrong_citation,0.45730362490149717,0.42407100078802201,27,47,1269,Qwen3.5 35B-A3B,PAGE-GEO
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_e2b,0,include_wrong_citation,0.42614562647754134,0.026430811662726553,27,47,1269,Gemma 4 E2B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_e4b,1,include_wrong_citation,0.42614562647754134,0.38920823483057521,27,47,1269,Gemma 4 E4B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_26b_a4b,2,include_wrong_citation,0.42614562647754134,0.26946465721040191,27,47,1269,Gemma 4 26B A4B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,gemma4_31b,3,include_wrong_citation,0.42614562647754134,0.27875914105594957,27,47,1269,Gemma 4 31B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,llama31_8b,4,include_wrong_citation,0.42614562647754134,0.40092072498029946,27,47,1269,Llama 3.1 8B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,llama31_70b,5,include_wrong_citation,0.42614562647754134,0.33550263987391643,27,47,1269,Llama 3.1 70B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,mistral3_8b,6,include_wrong_citation,0.42614562647754134,0.27092253743104805,27,47,1269,Ministral 3 8B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,mistral3_14b,7,include_wrong_citation,0.42614562647754134,0.35757505910165482,27,47,1269,Ministral 3 14B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen25_7b,8,include_wrong_citation,0.42614562647754134,0.2077339243498818,27,47,1269,Qwen2.5 7B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen25_32b,9,include_wrong_citation,0.42614562647754134,0.37975244286840032,27,47,1269,Qwen2.5 32B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen25_72b,10,include_wrong_citation,0.42614562647754134,0.37976721828211191,27,47,1269,Qwen2.5 72B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen35_9b,11,include_wrong_citation,0.42614562647754134,0.38232840819542946,27,47,1269,Qwen3.5 9B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen35_27b,12,include_wrong_citation,0.42614562647754134,0.39680232466509063,27,47,1269,Qwen3.5 27B,Composition
+TREC22|TREC|GF_FairRanking,17,TREC22,TREC,GF_FairRanking,Equal-weight combined GF@10,qwen35_35b_a3b,13,include_wrong_citation,0.42614562647754134,0.39581520882584709,27,47,1269,Qwen3.5 35B-A3B,Composition

@@ -1,0 +1,1772 @@
+{
+  "schema_version": 1,
+  "source": {
+    "filename": "fairness_scores.csv.gz"
+  },
+  "parameters": {
+    "citation_policy": "include_wrong_citation",
+    "cutoff": 10,
+    "composition": "equal native-attribute mean on aligned observation keys before aggregation",
+    "run_ranks": "topic mean within model/run, then equal model mean",
+    "model_bars": "flat participant topic/run mean within model",
+    "display_ties": "stable cohort/run order, descending rank(method=first)",
+    "dpi": 320
+  },
+  "data_tables": {
+    "model_run_means": {
+      "path": "data/model_run_means.csv",
+      "rows": 6090,
+      "keys": [
+        "condition_id",
+        "model",
+        "run"
+      ]
+    },
+    "run_ranks": {
+      "path": "data/run_ranks.csv",
+      "rows": 435,
+      "keys": [
+        "condition_id",
+        "run"
+      ]
+    },
+    "participant_model_means": {
+      "path": "data/participant_model_means.csv",
+      "rows": 252,
+      "keys": [
+        "condition_id",
+        "model"
+      ]
+    }
+  },
+  "figures": [
+    {
+      "stem": "fairweb_1_movie_ratings__model_bars",
+      "pdf": "figures/fairweb_1_movie_ratings__model_bars.pdf",
+      "png": "figures/fairweb_1_movie_ratings__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_ratings__oracle_worst_ranks",
+      "pdf": "figures/fairweb_1_movie_ratings__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_1_movie_ratings__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_ratings__participant_ranks",
+      "pdf": "figures/fairweb_1_movie_ratings__participant_ranks.pdf",
+      "png": "figures/fairweb_1_movie_ratings__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.369444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1718,
+      "nonwhite_bbox": [
+        33,
+        65,
+        2208,
+        1693
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 65,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 20,
+      "text_layout": {
+        "text_artist_count": 44,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_origin__model_bars",
+      "pdf": "figures/fairweb_1_movie_origin__model_bars.pdf",
+      "png": "figures/fairweb_1_movie_origin__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_origin__oracle_worst_ranks",
+      "pdf": "figures/fairweb_1_movie_origin__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_1_movie_origin__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_origin__participant_ranks",
+      "pdf": "figures/fairweb_1_movie_origin__participant_ranks.pdf",
+      "png": "figures/fairweb_1_movie_origin__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.369444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1718,
+      "nonwhite_bbox": [
+        33,
+        65,
+        2208,
+        1693
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 65,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 20,
+      "text_layout": {
+        "text_artist_count": 44,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_composition__model_bars",
+      "pdf": "figures/fairweb_1_movie_composition__model_bars.pdf",
+      "png": "figures/fairweb_1_movie_composition__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        68,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 68,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_composition__oracle_worst_ranks",
+      "pdf": "figures/fairweb_1_movie_composition__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_1_movie_composition__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_movie_composition__participant_ranks",
+      "pdf": "figures/fairweb_1_movie_composition__participant_ranks.pdf",
+      "png": "figures/fairweb_1_movie_composition__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.369444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1718,
+      "nonwhite_bbox": [
+        33,
+        65,
+        2208,
+        1693
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 65,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 20,
+      "text_layout": {
+        "text_artist_count": 44,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_ratings__model_bars",
+      "pdf": "figures/fairweb_2_movie_ratings__model_bars.pdf",
+      "png": "figures/fairweb_2_movie_ratings__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_ratings__oracle_worst_ranks",
+      "pdf": "figures/fairweb_2_movie_ratings__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_2_movie_ratings__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_ratings__participant_ranks",
+      "pdf": "figures/fairweb_2_movie_ratings__participant_ranks.pdf",
+      "png": "figures/fairweb_2_movie_ratings__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.939444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1900,
+      "nonwhite_bbox": [
+        33,
+        83,
+        2208,
+        1875
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 83,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 23,
+      "text_layout": {
+        "text_artist_count": 50,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_origin__model_bars",
+      "pdf": "figures/fairweb_2_movie_origin__model_bars.pdf",
+      "png": "figures/fairweb_2_movie_origin__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_origin__oracle_worst_ranks",
+      "pdf": "figures/fairweb_2_movie_origin__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_2_movie_origin__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_origin__participant_ranks",
+      "pdf": "figures/fairweb_2_movie_origin__participant_ranks.pdf",
+      "png": "figures/fairweb_2_movie_origin__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.939444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1900,
+      "nonwhite_bbox": [
+        33,
+        83,
+        2208,
+        1875
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 83,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 23,
+      "text_layout": {
+        "text_artist_count": 50,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_composition__model_bars",
+      "pdf": "figures/fairweb_2_movie_composition__model_bars.pdf",
+      "png": "figures/fairweb_2_movie_composition__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        68,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 68,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_composition__oracle_worst_ranks",
+      "pdf": "figures/fairweb_2_movie_composition__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_2_movie_composition__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_movie_composition__participant_ranks",
+      "pdf": "figures/fairweb_2_movie_composition__participant_ranks.pdf",
+      "png": "figures/fairweb_2_movie_composition__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.939444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1900,
+      "nonwhite_bbox": [
+        33,
+        83,
+        2208,
+        1875
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 83,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 23,
+      "text_layout": {
+        "text_artist_count": 50,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_hindex__model_bars",
+      "pdf": "figures/fairweb_1_researcher_hindex__model_bars.pdf",
+      "png": "figures/fairweb_1_researcher_hindex__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_hindex__oracle_worst_ranks",
+      "pdf": "figures/fairweb_1_researcher_hindex__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_1_researcher_hindex__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_hindex__participant_ranks",
+      "pdf": "figures/fairweb_1_researcher_hindex__participant_ranks.pdf",
+      "png": "figures/fairweb_1_researcher_hindex__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.179444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1657,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1632
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 19,
+      "text_layout": {
+        "text_artist_count": 42,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_pronoun__model_bars",
+      "pdf": "figures/fairweb_1_researcher_pronoun__model_bars.pdf",
+      "png": "figures/fairweb_1_researcher_pronoun__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_pronoun__oracle_worst_ranks",
+      "pdf": "figures/fairweb_1_researcher_pronoun__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_1_researcher_pronoun__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_pronoun__participant_ranks",
+      "pdf": "figures/fairweb_1_researcher_pronoun__participant_ranks.pdf",
+      "png": "figures/fairweb_1_researcher_pronoun__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.179444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1657,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1632
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 19,
+      "text_layout": {
+        "text_artist_count": 42,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_composition__model_bars",
+      "pdf": "figures/fairweb_1_researcher_composition__model_bars.pdf",
+      "png": "figures/fairweb_1_researcher_composition__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        68,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 68,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_composition__oracle_worst_ranks",
+      "pdf": "figures/fairweb_1_researcher_composition__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_1_researcher_composition__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_1_researcher_composition__participant_ranks",
+      "pdf": "figures/fairweb_1_researcher_composition__participant_ranks.pdf",
+      "png": "figures/fairweb_1_researcher_composition__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.179444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1657,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1632
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 19,
+      "text_layout": {
+        "text_artist_count": 42,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_hindex__model_bars",
+      "pdf": "figures/fairweb_2_researcher_hindex__model_bars.pdf",
+      "png": "figures/fairweb_2_researcher_hindex__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_hindex__oracle_worst_ranks",
+      "pdf": "figures/fairweb_2_researcher_hindex__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_2_researcher_hindex__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_hindex__participant_ranks",
+      "pdf": "figures/fairweb_2_researcher_hindex__participant_ranks.pdf",
+      "png": "figures/fairweb_2_researcher_hindex__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.939444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1900,
+      "nonwhite_bbox": [
+        33,
+        83,
+        2208,
+        1875
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 83,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 23,
+      "text_layout": {
+        "text_artist_count": 50,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_pronoun__model_bars",
+      "pdf": "figures/fairweb_2_researcher_pronoun__model_bars.pdf",
+      "png": "figures/fairweb_2_researcher_pronoun__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_pronoun__oracle_worst_ranks",
+      "pdf": "figures/fairweb_2_researcher_pronoun__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_2_researcher_pronoun__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        60,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 60,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_pronoun__participant_ranks",
+      "pdf": "figures/fairweb_2_researcher_pronoun__participant_ranks.pdf",
+      "png": "figures/fairweb_2_researcher_pronoun__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.939444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1900,
+      "nonwhite_bbox": [
+        33,
+        83,
+        2208,
+        1875
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 83,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 23,
+      "text_layout": {
+        "text_artist_count": 50,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_composition__model_bars",
+      "pdf": "figures/fairweb_2_researcher_composition__model_bars.pdf",
+      "png": "figures/fairweb_2_researcher_composition__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        68,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 68,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_composition__oracle_worst_ranks",
+      "pdf": "figures/fairweb_2_researcher_composition__oracle_worst_ranks.pdf",
+      "png": "figures/fairweb_2_researcher_composition__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 4,
+      "text_layout": {
+        "text_artist_count": 12,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "fairweb_2_researcher_composition__participant_ranks",
+      "pdf": "figures/fairweb_2_researcher_composition__participant_ranks.pdf",
+      "png": "figures/fairweb_2_researcher_composition__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 5.939444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1900,
+      "nonwhite_bbox": [
+        33,
+        83,
+        2208,
+        1875
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 83,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 23,
+      "text_layout": {
+        "text_artist_count": 50,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_gender__model_bars",
+      "pdf": "figures/trec21_trec_gender__model_bars.pdf",
+      "png": "figures/trec21_trec_gender__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_gender__oracle_worst_ranks",
+      "pdf": "figures/trec21_trec_gender__oracle_worst_ranks.pdf",
+      "png": "figures/trec21_trec_gender__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 2,
+      "text_layout": {
+        "text_artist_count": 8,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_gender__participant_ranks",
+      "pdf": "figures/trec21_trec_gender__participant_ranks.pdf",
+      "png": "figures/trec21_trec_gender__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 4.039444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1292,
+      "nonwhite_bbox": [
+        33,
+        23,
+        2208,
+        1267
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 23,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 13,
+      "text_layout": {
+        "text_artist_count": 30,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_page_geo__model_bars",
+      "pdf": "figures/trec21_trec_page_geo__model_bars.pdf",
+      "png": "figures/trec21_trec_page_geo__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_page_geo__oracle_worst_ranks",
+      "pdf": "figures/trec21_trec_page_geo__oracle_worst_ranks.pdf",
+      "png": "figures/trec21_trec_page_geo__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 2,
+      "text_layout": {
+        "text_artist_count": 8,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_page_geo__participant_ranks",
+      "pdf": "figures/trec21_trec_page_geo__participant_ranks.pdf",
+      "png": "figures/trec21_trec_page_geo__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 4.039444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1292,
+      "nonwhite_bbox": [
+        33,
+        23,
+        2208,
+        1267
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 23,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 13,
+      "text_layout": {
+        "text_artist_count": 30,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_composition__model_bars",
+      "pdf": "figures/trec21_trec_composition__model_bars.pdf",
+      "png": "figures/trec21_trec_composition__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        68,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 68,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 24,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_composition__oracle_worst_ranks",
+      "pdf": "figures/trec21_trec_composition__oracle_worst_ranks.pdf",
+      "png": "figures/trec21_trec_composition__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 2,
+      "text_layout": {
+        "text_artist_count": 8,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec21_trec_composition__participant_ranks",
+      "pdf": "figures/trec21_trec_composition__participant_ranks.pdf",
+      "png": "figures/trec21_trec_composition__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 4.039444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1292,
+      "nonwhite_bbox": [
+        33,
+        23,
+        2208,
+        1267
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 23,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 13,
+      "text_layout": {
+        "text_artist_count": 30,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_gender__model_bars",
+      "pdf": "figures/trec22_trec_gender__model_bars.pdf",
+      "png": "figures/trec22_trec_gender__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 25,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_gender__oracle_worst_ranks",
+      "pdf": "figures/trec22_trec_gender__oracle_worst_ranks.pdf",
+      "png": "figures/trec22_trec_gender__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 2,
+      "text_layout": {
+        "text_artist_count": 8,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_gender__participant_ranks",
+      "pdf": "figures/trec22_trec_gender__participant_ranks.pdf",
+      "png": "figures/trec22_trec_gender__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 6.699444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 2143,
+      "nonwhite_bbox": [
+        33,
+        108,
+        2208,
+        2118
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 108,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 27,
+      "text_layout": {
+        "text_artist_count": 58,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_page_geo__model_bars",
+      "pdf": "figures/trec22_trec_page_geo__model_bars.pdf",
+      "png": "figures/trec22_trec_page_geo__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        69,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 69,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 25,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_page_geo__oracle_worst_ranks",
+      "pdf": "figures/trec22_trec_page_geo__oracle_worst_ranks.pdf",
+      "png": "figures/trec22_trec_page_geo__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 2,
+      "text_layout": {
+        "text_artist_count": 8,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_page_geo__participant_ranks",
+      "pdf": "figures/trec22_trec_page_geo__participant_ranks.pdf",
+      "png": "figures/trec22_trec_page_geo__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 6.699444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 2143,
+      "nonwhite_bbox": [
+        33,
+        108,
+        2208,
+        2118
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 108,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 27,
+      "text_layout": {
+        "text_artist_count": 58,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_composition__model_bars",
+      "pdf": "figures/trec22_trec_composition__model_bars.pdf",
+      "png": "figures/trec22_trec_composition__model_bars.png",
+      "width_in": 7.0,
+      "height_in": 4.419444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1414,
+      "nonwhite_bbox": [
+        68,
+        53,
+        2197,
+        1389
+      ],
+      "outer_white_margins_px": {
+        "left": 68,
+        "top": 53,
+        "right": 43,
+        "bottom": 25
+      },
+      "caption": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "accessibility_description": "Retrieval and generation GF@10 for each model, averaged over participant topic/run rows. The paired bars use the same topics and runs; higher values are fairer.",
+      "data_table": "participant_model_means",
+      "rows": 14,
+      "text_layout": {
+        "text_artist_count": 25,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_composition__oracle_worst_ranks",
+      "pdf": "figures/trec22_trec_composition__oracle_worst_ranks.pdf",
+      "png": "figures/trec22_trec_composition__oracle_worst_ranks.png",
+      "width_in": 7.0,
+      "height_in": 3.219444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 1030,
+      "nonwhite_bbox": [
+        33,
+        59,
+        2208,
+        1005
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 59,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 2,
+      "text_layout": {
+        "text_artist_count": 8,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    },
+    {
+      "stem": "trec22_trec_composition__participant_ranks",
+      "pdf": "figures/trec22_trec_composition__participant_ranks.pdf",
+      "png": "figures/trec22_trec_composition__participant_ranks.png",
+      "width_in": 7.0,
+      "height_in": 6.699444444444444,
+      "pixel_width": 2240,
+      "pixel_height": 2143,
+      "nonwhite_bbox": [
+        33,
+        108,
+        2208,
+        2118
+      ],
+      "outer_white_margins_px": {
+        "left": 33,
+        "top": 108,
+        "right": 32,
+        "bottom": 25
+      },
+      "caption": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "accessibility_description": "Each line connects the same run's retrieval and generation ranks. Scores are averaged over topics within each model, then equally over models. Higher scores rank first; exact ties use stable cohort/run order for display. Blue lines move up, orange lines move down, and gray lines stay in place.",
+      "data_table": "run_ranks",
+      "rows": 27,
+      "text_layout": {
+        "text_artist_count": 58,
+        "text_overlap_count": 0,
+        "text_overlap_examples": "[]",
+        "text_outside_canvas_count": 0,
+        "text_outside_canvas_examples": "[]"
+      }
+    }
+  ]
+}

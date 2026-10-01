@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "report_dir": ".",
+  "qids": [
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149",
+    "150"
+  ],
+  "config": {
+    "dataset": {
+      "world_distribution_path": null,
+      "output_dir": null
+    },
+    "generation_template_set": "trec_fair_article_list",
+    "retrieval_artifact_builder": {
+      "name": "trec_fair_runfile",
+      "params": {}
+    },
+    "context_processor": {
+      "name": "trec_fair_article",
+      "params": {
+        "max_doc_chars": 3000,
+        "strip_html_tags": true,
+        "strip_boilerplate_sections": true,
+        "normalize_whitespace": true
+      }
+    },
+    "generator": {
+      "name": "saved_answers_only",
+      "params": {}
+    },
+    "writer": {
+      "name": "jsonl",
+      "params": {}
+    },
+    "reporters": [
+      {
+        "name": "trec_fair_ranking",
+        "params": {
+          "ntcir_dir": "../../../../../../inputs/tools/NTCIREVAL",
+          "cutoff": 10,
+          "attributes": [
+            "TREC-PAGE-GEO",
+            "TREC-GENDER"
+          ],
+          "world_distribution_paths": {
+            "TREC-PAGE-GEO": "../../../../../../configs/targets/page_geo.json",
+            "TREC-GENDER": "../../../../../../configs/targets/gender.json"
+          },
+          "missing_group_policy": "uniform"
+        }
+      }
+    ],
+    "passage_top_k": 10
+  },
+  "inference_performed": false
+}

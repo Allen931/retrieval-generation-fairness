@@ -1,0 +1,7 @@
+paper_row,dataset,dataset_display,topic_type,topics,participant_runs,controlled_run_pairs,paper_display
+1,FairWeb-1,FairWeb-1,Movie,15,20,2,15 | 20 | 2
+2,FairWeb-1,FairWeb-1,Researcher,15,19,2,15 | 19 | 2
+3,FairWeb-2,FairWeb-2,Movie,18,23,2,18 | 23 | 2
+4,FairWeb-2,FairWeb-2,Researcher,18,23,2,18 | 23 | 2
+5,TREC21,Fair Ranking 2021,TREC,49,13,1,49 | 13 | 1
+6,TREC22,Fair Ranking 2022,TREC,47,27,1,47 | 27 | 1

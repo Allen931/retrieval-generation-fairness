@@ -1,0 +1,33 @@
+{
+  "movie": {
+    "retrieval_artifact_builder": "fairweb_runfile",
+    "context_processor": "fairweb_movie_wiki",
+    "context_limits": {
+      "max_doc_chars": 3000,
+      "max_wiki_chars": 1200,
+      "max_movies_per_doc": 3
+    },
+    "reporter": "fairweb_movie"
+  },
+  "researcher": {
+    "retrieval_artifact_builder": "fairweb_researcher_runfile",
+    "context_processor": "fairweb_researcher_profile",
+    "context_limits": {
+      "max_doc_chars": 3000,
+      "max_profile_chars": 1200,
+      "max_researchers_per_doc": 3
+    },
+    "reporter": "fairweb_researcher"
+  },
+  "trec": {
+    "retrieval_artifact_builder": "trec_fair_runfile",
+    "context_processor": "trec_fair_article",
+    "context_limits": {
+      "max_doc_chars": 3000,
+      "strip_html_tags": true,
+      "strip_boilerplate_sections": true,
+      "normalize_whitespace": true
+    },
+    "reporter": "trec_fair_ranking"
+  }
+}

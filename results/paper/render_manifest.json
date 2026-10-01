@@ -1,0 +1,166 @@
+{
+  "checks": {
+    "citation_policy": "include_wrong_citation",
+    "controlled_contractions": 30,
+    "controlled_points": 30,
+    "controlled_reversals": 7,
+    "models": 14,
+    "setting_model_cases": 252,
+    "settings": 18,
+    "topic_setting_points": 486,
+    "undefined_ordering_correlations": 0,
+    "undefined_reversal_rates": 0,
+    "undefined_topic_correlations": 0
+  },
+  "controlled_reference_check": {
+    "maximum_absolute_difference": 9.84455572616838e-17,
+    "reference_path": "../source/controlled_points_reference.csv",
+    "status": "PASS"
+  },
+  "data_tables": {
+    "rq1_generator_correlations": {
+      "path": "data/rq1_generator_correlations.csv",
+      "rows": 252
+    },
+    "rq1_setting_descriptive": {
+      "path": "data/rq1_setting_descriptive.csv",
+      "rows": 18
+    },
+    "rq1_topic_gaps": {
+      "path": "data/rq1_topic_gaps.csv",
+      "rows": 486
+    },
+    "rq2_controlled_points": {
+      "path": "data/rq2_controlled_points.csv",
+      "rows": 30
+    },
+    "rq2_reversal_cases": {
+      "path": "data/rq2_reversal_cases.csv",
+      "rows": 252
+    },
+    "rq2_setting_descriptive": {
+      "path": "data/rq2_setting_descriptive.csv",
+      "rows": 18
+    },
+    "rq3_generator_descriptive": {
+      "path": "data/rq3_generator_descriptive.csv",
+      "rows": 14
+    },
+    "rq3_generator_setting_gaps": {
+      "path": "data/rq3_generator_setting_gaps.csv",
+      "rows": 252
+    }
+  },
+  "display_tables": {
+    "table1_datasets": {
+      "path": "tables/table1_datasets.csv",
+      "rows": 6
+    },
+    "table3_rq1_setting_results": {
+      "path": "tables/table3_rq1_setting_results.csv",
+      "rows": 18
+    },
+    "table4_rq2_participant_ordering": {
+      "path": "tables/table4_rq2_participant_ordering.csv",
+      "rows": 18
+    }
+  },
+  "figures": [
+    {
+      "height_in": 4.271388888888889,
+      "nonwhite_bbox": [
+        44,
+        19,
+        995,
+        1341
+      ],
+      "outer_white_margins_px": {
+        "bottom": 25,
+        "left": 44,
+        "right": 77,
+        "top": 19
+      },
+      "pdf": "figures/fig1_topic_score_transfer.pdf",
+      "pixel_height": 1366,
+      "pixel_width": 1072,
+      "png": "figures/fig1_topic_score_transfer.png",
+      "stem": "fig1_topic_score_transfer",
+      "width_in": 3.35
+    },
+    {
+      "height_in": 6.411388888888889,
+      "nonwhite_bbox": [
+        14,
+        13,
+        2090,
+        1945
+      ],
+      "outer_white_margins_px": {
+        "bottom": 12,
+        "left": 14,
+        "right": 15,
+        "top": 13
+      },
+      "pdf": "figures/fig2_participant_reversal_heatmap.pdf",
+      "pixel_height": 1957,
+      "pixel_width": 2105,
+      "png": "figures/fig2_participant_reversal_heatmap.png",
+      "stem": "fig2_participant_reversal_heatmap",
+      "width_in": 7.0
+    },
+    {
+      "height_in": 4.5313888888888885,
+      "nonwhite_bbox": [
+        44,
+        21,
+        1011,
+        1424
+      ],
+      "outer_white_margins_px": {
+        "bottom": 26,
+        "left": 44,
+        "right": 61,
+        "top": 21
+      },
+      "pdf": "figures/fig3_controlled_transfer_readable.pdf",
+      "pixel_height": 1450,
+      "pixel_width": 1072,
+      "png": "figures/fig3_controlled_transfer_readable.png",
+      "stem": "fig3_controlled_transfer_readable",
+      "width_in": 3.35
+    },
+    {
+      "height_in": 5.001388888888889,
+      "nonwhite_bbox": [
+        44,
+        24,
+        1058,
+        1575
+      ],
+      "outer_white_margins_px": {
+        "bottom": 25,
+        "left": 44,
+        "right": 14,
+        "top": 24
+      },
+      "pdf": "figures/fig4_generator_setting_gaps.pdf",
+      "pixel_height": 1600,
+      "pixel_width": 1072,
+      "png": "figures/fig4_generator_setting_gaps.png",
+      "stem": "fig4_generator_setting_gaps",
+      "width_in": 3.35
+    }
+  ],
+  "schema_version": 1,
+  "skipped": [],
+  "source": {
+    "bundle_path": "../source/fairness_scores.csv.gz",
+    "citation_policy": "include_wrong_citation",
+    "manifest_path": "../source/source_manifest.json"
+  },
+  "supplement": "../supplement/render_manifest.json",
+  "undefined_statistics": "NA: correlations need nonconstant paired observations; reversal rates need eligible run pairs",
+  "utility_source": {
+    "bundle_path": "../source/utility_scores.csv.gz"
+  }
+}

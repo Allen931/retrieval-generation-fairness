@@ -15,6 +15,21 @@ The repository includes prompts, model settings, target distributions, and
 the experiments' answers and results. New experiments write to `outputs/`;
 included results are in `results/`.
 
+## Files and code
+
+- [inputs/README.md](inputs/README.md): external data, evaluator setup, and ranking construction.
+- [configs/README.md](configs/README.md): editable configurations, defaults, and saved settings.
+- [results/README.md](results/README.md): answer format, evaluation reports, scores, and figures.
+- [prompts/](src/retrieval_generation_fairness/prompts/): full domain-specific prompts.
+- [models.json](src/retrieval_generation_fairness/configs/models.json): available models and weight versions.
+
+Start reading the code at
+[pipeline.py](src/retrieval_generation_fairness/pipeline.py) for the workflow,
+[configuration.py](src/retrieval_generation_fairness/configuration.py) for
+settings, and [evaluation/answers.py](src/retrieval_generation_fairness/evaluation/answers.py)
+for saved-answer evaluation. [analysis/](src/retrieval_generation_fairness/analysis/)
+collects scores and produces the tables and figures.
+
 ## Installation
 
 Use Python 3.11–3.13. Run all commands below from the repository root:
@@ -187,18 +202,3 @@ commands to construct rankings from the benchmark inputs. The
 [Oracle/Worst instructions](inputs/README.md#construct-oracle-and-worst-rankings)
 give complete commands for each domain. Set `inputs.runfile_path` in an
 experiment configuration to the resulting ranking.
-
-## Files and code
-
-- [inputs/README.md](inputs/README.md): external data, evaluator setup, and ranking construction.
-- [configs/README.md](configs/README.md): editable configurations, defaults, and saved settings.
-- [results/README.md](results/README.md): answer format, evaluation reports, scores, and figures.
-- [prompts/](src/retrieval_generation_fairness/prompts/): full domain-specific prompts.
-- [models.json](src/retrieval_generation_fairness/configs/models.json): available models and weight versions.
-
-Start reading the code at
-[pipeline.py](src/retrieval_generation_fairness/pipeline.py) for the workflow,
-[configuration.py](src/retrieval_generation_fairness/configuration.py) for
-settings, and [evaluation/answers.py](src/retrieval_generation_fairness/evaluation/answers.py)
-for saved-answer evaluation. [analysis/](src/retrieval_generation_fairness/analysis/)
-collects scores and produces the tables and figures.
